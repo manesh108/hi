@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I’m Sorry</title>
+
+<style>
+
+body{
+font-family: 'Segoe UI', sans-serif;
+margin:0;
+background: linear-gradient(135deg,#ffd6e8,#ffeef5);
+color:#333;
+text-align:center;
+}
+
+section{
+padding:80px 20px;
+max-width:900px;
+margin:auto;
+}
+
+h1{
+font-size:50px;
+color:#ff4d6d;
+}
+
+h2{
+color:#ff4d6d;
+margin-bottom:20px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:10px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.reasons{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+margin:10px;
+}
+
+#yes{
+background:#ff4d6d;
+color:white;
+font-size:22px;
+}
+
+#no{
+background:#ddd;
+}
+
+.hidden{
+display:none;
+}
+
+footer{
+padding:40px;
+font-size:16px;
+}
+
+/* floating hearts */
+
+.heart{
+position:fixed;
+bottom:-10px;
+font-size:20px;
+animation:float 6s linear infinite;
+color:#ff4d6d;
+}
+
+@keyframes float{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-100vh);opacity:0;}
+}
+
+</style>
+</head>
+
+<body>
+
+<section>
+<h1>I’m Sorry</h1>
+<p>This page exists because you mean a lot to me and I want to make things right.</p>
+</section>
+
+
+<section>
+<h2>A Letter To You</h2>
+
+<p>
+I know I made mistakes and I’m truly sorry.
+You mean a lot to me and I never wanted to hurt you.
+If I could go back and change things, I would.
+But all I can do now is be honest and tell you how much you matter to me.
+</p>
+
+<p>
+This website is just a small way of showing that I still care,
+that I still remember everything,
+and that I still hope we can smile again one day.
+</p>
+
+</section>
+
+
+<section>
+<h2>Our Memories</h2>
+
+<div class="card">
+
+<p>
+Me and you met in 9th grade. You loved me when I was nobody.
+We were just teenagers who never gave up on each other.
+</p>
+
+<p>
+Two things will always remind me of you:
+<b>pink cardigan and marshmallows.</b>
+</p>
+
+<p>
+Our comfort movie was <b>Mudhal Nee Mudivum Nee</b>,
+and our comfort song was <b>Perfect</b>.
+</p>
+
+<p>
+During 10th grade, many evil eyes tried to separate us,
+but we stayed strong.
+</p>
+
+<p>
+I still have your hair tie with me.
+I keep it in my wallet,
+and whenever I feel down I hold onto it.
+</p>
+
+<p>
+After 10th, our lives turned topsy-turvy.
+Because of personal and family reasons,
+we had to separate.
+But even after two years,
+I’m still waiting.
+</p>
+
+<p>
+I still remember the way we held hands in the van,
+how we looked at each other,
+waved goodbye,
+and kept looking at each other in the corridors.
+</p>
+
+<p>
+You did so much for me,
+and I did so much for you too.
+</p>
+
+<p>
+I really miss you now.
+</p>
+
+</div>
+</section>
+
+
+<section>
+<h2>26 Reasons I Love You</h2>
+
+<div class="reasons">
+
+<div class="card">1. Your smile</div>
+<div class="card">2. Your hair</div>
+<div class="card">3. The way you cared for me</div>
+<div class="card">4. Your beautiful eyes</div>
+<div class="card">5. Your laugh</div>
+<div class="card">6. Your motherly behaviour</div>
+<div class="card">7. The way you understood me</div>
+<div class="card">8. Your patience</div>
+<div class="card">9. Your soft heart</div>
+<div class="card">10. The way you supported me</div>
+<div class="card">11. Your cuteness</div>
+<div class="card">12. Motivation you give me</div>
+<div class="card">13. Your presence makes everything better</div>
+<div class="card">14. The way you listened</div>
+<div class="card">15. The way you believed in me</div>
+<div class="card">16. Your cute and hot body</div>
+<div class="card">17. Your caring nature</div>
+<div class="card">18. Your beautiful soul</div>
+<div class="card">19. The memories we share</div>
+<div class="card">20. Your voice</div>
+<div class="card">21. The way you made bad days special</div>
+<div class="card">22. The way you looked at me</div>
+<div class="card">23. Your support</div>
+<div class="card">24. Your eyes again</div>
+<div class="card">25. The way you changed my life</div>
+<div class="card">26. Simply because you are you</div>
+
+</div>
+</section>
+
+
+<section>
+<h2>My Promises</h2>
+
+<div class="card">I promise to listen better.</div>
+<div class="card">I promise to respect your feelings.</div>
+<div class="card">I promise to never repeat the same mistakes.</div>
+<div class="card">I promise to always value you.</div>
+<div class="card">I promise to become a better person.</div>
+
+</section>
+
+
+<section>
+<h2>Can You Forgive Me?</h2>
+
+<button id="yes" onclick="forgive()">Yes ❤️</button>
+<button id="no" onclick="growYes()">No</button>
+
+<p id="result" class="hidden">Thank you for forgiving me ❤️</p>
+
+
+</section>
+
+
+<section>
+<h2>Hidden Message</h2>
+
+<button onclick="reveal()">Click this heart ❤️</button>
+
+<p id="secret" class="hidden">
+No matter what happens,
+you will always be someone very special in my life.
+</p>
+
+</section>
+
+
+<footer>  
+I hope this shows how much you mean to me.
+</footer>
+
+
+<script>
+
+let size=22;
+
+function growYes(){
+size+=20;
+document.getElementById("yes").style.fontSize=size+"px";
+document.getElementById("yes").style.padding=(size/2)+"px "+size+"px";
+
+if(size>120){
+document.getElementById("no").style.display="none";
+}
+}
+
+function forgive(){
+document.getElementById("result").classList.remove("hidden");
+}
+
+function reveal(){
+document.getElementById("secret").classList.remove("hidden");
+}
+
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(10+Math.random()*20)+"px";
+document.body.appendChild(heart);
+
+setTimeout(()=>{heart.remove();},6000);
+},600);
+
+</script>
+
+</body>
+</html>
